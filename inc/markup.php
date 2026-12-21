@@ -305,13 +305,13 @@ function media_text( string $file, string $alt, string $inner, string $position 
 	);
 }
 
-/** Paragraph whose text comes from a Studio Kit organisation field, with fallback text. */
+/** Paragraph whose text comes from an Art: Set organisation field, with fallback text. */
 function org_p( string $key, string $fallback, string $class = '' ): string {
 	$attrs = array(
 		'metadata' => array(
 			'bindings' => array(
 				'content' => array(
-					'source' => 'studio-kit/org',
+					'source' => 'art-set/org',
 					'args'   => array( 'key' => $key ),
 				),
 			),

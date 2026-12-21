@@ -5,7 +5,7 @@
  * A standalone block theme (no parent), so the editor offers only this
  * site's designs. The theme only holds what is specific to this client: tokens (theme.json),
  * patterns, template parts and a little CSS. Reusable behaviour lives in the
- * Studio Kit plugin.
+ * The Art: Set plugin (art-set).
  *
  * @package Friskfonden
  */

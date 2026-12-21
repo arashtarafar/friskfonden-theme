@@ -1,6 +1,6 @@
 # Friskfonden theme
 
-Standalone block theme for friskfonden.se. Client-specific: design tokens, patterns, template parts and templates. Reusable behaviour (organisation details, custom blocks, custom tables) lives in the **Studio Kit** plugin, which this theme expects to be active.
+Standalone block theme for friskfonden.se. Client-specific: design tokens, patterns, template parts and templates. Reusable behaviour (organisation details, custom blocks, custom tables) lives in the **The Art: Set** plugin (`art-set`), which this theme expects to be active.
 
 Requires WordPress 7.0+ (built and tested on 7.2) and PHP 8.1+.
 
