@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Överrubrik",
+	"slug": "eyebrow",
+	"blockTypes": [ "core/paragraph" ],
+	"styles": {
+		"color": { "text": "var:preset|color|primary" },
+		"typography": {
+			"fontSize": "var:preset|font-size|x-small",
+			"fontWeight": "750",
+			"letterSpacing": "0.13em",
+			"textTransform": "uppercase",
+			"lineHeight": "1.4"
+		}
+	}
+}

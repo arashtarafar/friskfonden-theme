@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Notis",
+	"slug": "notice",
+	"blockTypes": [ "core/group" ],
+	"styles": {
+		"color": { "background": "var:preset|color|notice" },
+		"border": { "left": { "color": "var:preset|color|primary", "width": "4px", "style": "solid" } },
+		"spacing": {
+			"padding": { "top": "var:preset|spacing|30", "bottom": "var:preset|spacing|30", "left": "var:preset|spacing|30", "right": "var:preset|spacing|30" },
+			"blockGap": "0.6rem"
+		},
+		"elements": {
+			"heading": { "typography": { "fontFamily": "var:preset|font-family|body", "fontSize": "var:preset|font-size|large", "fontWeight": "650", "letterSpacing": "0" } }
+		}
+	}
+}

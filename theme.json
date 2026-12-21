@@ -1,0 +1,255 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": true,
+			"customGradient": false,
+			"palette": [
+				{ "slug": "base", "name": "Vit", "color": "#ffffff" },
+				{ "slug": "contrast", "name": "Brödtext", "color": "#253c32" },
+				{ "slug": "heading", "name": "Rubrik", "color": "#173f32" },
+				{ "slug": "muted", "name": "Dämpad", "color": "#59685e" },
+				{ "slug": "primary", "name": "Grön", "color": "#347554" },
+				{ "slug": "primary-hover", "name": "Grön, hovring", "color": "#235e43" },
+				{ "slug": "highlight", "name": "Grön yta", "color": "#286044" },
+				{ "slug": "deep", "name": "Mörkgrön yta", "color": "#193e32" },
+				{ "slug": "surface", "name": "Ljusgrön yta", "color": "#eef3eb" },
+				{ "slug": "surface-alt", "name": "Hero-yta", "color": "#f1f5ed" },
+				{ "slug": "notice", "name": "Notisyta", "color": "#f5f7f0" },
+				{ "slug": "border", "name": "Linje", "color": "#dce5da" },
+				{ "slug": "rule", "name": "Linje, ämne", "color": "#a3bcaa" },
+				{ "slug": "accent", "name": "Guld (fokus)", "color": "#a77d3f" }
+			]
+		},
+		"layout": {
+			"contentSize": "820px",
+			"wideSize": "1180px"
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"units": [ "px", "rem", "em", "%", "vw", "vh" ],
+			"spacingSizes": [
+				{ "slug": "10", "name": "XS", "size": "0.5rem" },
+				{ "slug": "20", "name": "S", "size": "0.75rem" },
+				{ "slug": "30", "name": "M", "size": "1.5rem" },
+				{ "slug": "40", "name": "L", "size": "2.5rem" },
+				{ "slug": "50", "name": "XL", "size": "clamp(2rem, 4vw, 3.75rem)" },
+				{ "slug": "60", "name": "Sektion", "size": "clamp(2.625rem, 6vw, 4.5rem)" },
+				{ "slug": "70", "name": "XXL", "size": "clamp(3rem, 8vw, 6rem)" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": false,
+			"fontFamilies": [
+				{
+					"slug": "body",
+					"name": "System sans",
+					"fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+				},
+				{
+					"slug": "heading",
+					"name": "Georgia serif",
+					"fontFamily": "Georgia, \"Times New Roman\", serif"
+				}
+			],
+			"fontSizes": [
+				{ "slug": "x-small", "name": "XS", "size": "0.82rem" },
+				{ "slug": "small", "name": "S", "size": "0.94rem" },
+				{ "slug": "medium", "name": "M", "size": "1.0625rem" },
+				{ "slug": "large", "name": "L", "size": "1.19rem" },
+				{ "slug": "lead", "name": "Ingress", "size": "clamp(1.12rem, 1.5vw, 1.32rem)" },
+				{ "slug": "x-large", "name": "XL", "size": "1.6rem" },
+				{ "slug": "xx-large", "name": "XXL", "size": "clamp(1.85rem, 3vw, 3.15rem)" },
+				{ "slug": "display", "name": "Display", "size": "clamp(2.65rem, 5vw, 5.3rem)" }
+			]
+		},
+		"custom": {
+			"focus": { "ring": "3px solid #a77d3f", "offset": "4px" },
+			"button": { "outlineBorder": "#739780", "outlineHover": "#e0ede2", "lightBg": "#f5f8ef" },
+			"radius": { "button": "4px", "card": "6px", "image": "8px" },
+			"breakpoint": { "tablet": "1100px", "mobile": "820px", "small": "510px" }
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|base",
+			"text": "var:preset|color|contrast"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|body",
+			"fontSize": "var:preset|font-size|medium",
+			"lineHeight": "1.65"
+		},
+		"spacing": {
+			"blockGap": "1.25rem",
+			"padding": {
+				"left": "clamp(18px, 4vw, 36px)",
+				"right": "clamp(18px, 4vw, 36px)"
+			}
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "var:preset|color|primary" },
+				"typography": { "textDecoration": "underline" },
+				":hover": { "color": { "text": "var:preset|color|primary-hover" } }
+			},
+			"heading": {
+				"color": { "text": "var:preset|color|heading" },
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "500",
+					"lineHeight": "1.12",
+					"letterSpacing": "-0.025em"
+				}
+			},
+			"h1": { "typography": { "fontSize": "var:preset|font-size|display" } },
+			"h2": { "typography": { "fontSize": "var:preset|font-size|xx-large" } },
+			"h3": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|body",
+					"fontSize": "var:preset|font-size|large",
+					"fontWeight": "650",
+					"lineHeight": "1.35",
+					"letterSpacing": "0"
+				}
+			},
+			"h4": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|body",
+					"fontSize": "var:preset|font-size|medium",
+					"fontWeight": "650",
+					"lineHeight": "1.4",
+					"letterSpacing": "0"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|primary",
+					"text": "var:preset|color|base"
+				},
+				"border": {
+					"width": "1px",
+					"style": "solid",
+					"color": "var:preset|color|primary",
+					"radius": "4px"
+				},
+				"spacing": { "padding": { "top": "13px", "bottom": "13px", "left": "22px", "right": "22px" } },
+				"typography": {
+					"fontFamily": "var:preset|font-family|body",
+					"fontSize": "1rem",
+					"fontWeight": "650",
+					"lineHeight": "1.3",
+					"textDecoration": "none"
+				},
+				":hover": {
+					"color": { "background": "var:preset|color|primary-hover", "text": "var:preset|color|base" },
+					"border": { "color": "var:preset|color|primary-hover" }
+				},
+				":focus": {
+					"outline": { "color": "var:preset|color|accent", "offset": "4px", "style": "solid", "width": "3px" }
+				}
+			},
+			"caption": {
+				"color": { "text": "var:preset|color|muted" },
+				"typography": { "fontSize": "var:preset|font-size|small" }
+			}
+		},
+		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"color": { "background": "transparent", "text": "var:preset|color|heading" },
+						"border": { "color": "var(--wp--custom--button--outline-border)", "width": "1px", "style": "solid" },
+						"spacing": { "padding": { "top": "13px", "bottom": "13px", "left": "22px", "right": "22px" } }
+					}
+				}
+			},
+			"core/image": {
+				"border": { "radius": "8px" }
+			},
+			"core/media-text": {
+				"border": { "radius": "0" }
+			},
+			"core/navigation": {
+				"typography": { "fontSize": "0.91rem", "fontWeight": "600" },
+				"elements": {
+					"link": {
+						"color": { "text": "var:preset|color|heading" },
+						"typography": { "textDecoration": "none" },
+						":hover": { "color": { "text": "var:preset|color|primary" } }
+					}
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontSize": "1.22rem",
+					"letterSpacing": "0.06em",
+					"textTransform": "uppercase",
+					"fontWeight": "500",
+					"lineHeight": "1.1"
+				},
+				"elements": {
+					"link": {
+						"color": { "text": "var:preset|color|heading" },
+						"typography": { "textDecoration": "none" }
+					}
+				}
+			},
+			"core/site-tagline": {
+				"color": { "text": "var:preset|color|muted" },
+				"typography": { "fontSize": "0.72rem", "lineHeight": "1.3" }
+			},
+			"core/separator": {
+				"color": { "text": "var:preset|color|border" },
+				"border": { "width": "1px 0 0 0" }
+			},
+			"core/accordion": {
+				"border": { "top": { "color": "var:preset|color|border", "width": "1px", "style": "solid" } }
+			},
+			"core/accordion-item": {
+				"border": { "bottom": { "color": "var:preset|color|border", "width": "1px", "style": "solid" } }
+			},
+			"core/accordion-heading": {
+				"color": { "text": "var:preset|color|heading" },
+				"typography": {
+					"fontFamily": "var:preset|font-family|body",
+					"fontSize": "var:preset|font-size|large",
+					"fontWeight": "650",
+					"letterSpacing": "0"
+				},
+				"spacing": { "padding": { "top": "1.1rem", "bottom": "1.1rem" } }
+			},
+			"core/accordion-panel": {
+				"spacing": { "padding": { "bottom": "1.25rem" } }
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": { "text": "var:preset|color|heading" },
+						"typography": { "textDecoration": "none" }
+					}
+				}
+			},
+			"core/post-date": {
+				"color": { "text": "var:preset|color|muted" },
+				"typography": { "fontSize": "var:preset|font-size|small" }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "review-banner", "title": "Granskningsbanner", "area": "header" },
+		{ "name": "header", "title": "Sidhuvud", "area": "header" },
+		{ "name": "footer", "title": "Sidfot", "area": "footer" }
+	],
+	"customTemplates": [
+		{ "name": "page-with-title", "title": "Sida med rubrik", "postTypes": [ "page" ] }
+	]
+}

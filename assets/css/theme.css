@@ -1,0 +1,62 @@
+/*
+ * The few rules theme.json cannot express. Loaded on the front end and in the editor.
+ * Keep this file short: anything that can be a token or a style variation belongs in theme.json.
+ */
+
+/* Focus ring (gold, the only non-green accent). */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: var(--wp--custom--focus--ring);
+	outline-offset: var(--wp--custom--focus--offset);
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+}
+
+/* Header: active page gets a 3px green underline. */
+.site-header .wp-block-navigation-item > a { padding-block: 0.35rem; border-bottom: 3px solid transparent; }
+.site-header .wp-block-navigation-item.current-menu-item > a,
+.site-header .wp-block-navigation-item > a[aria-current="page"] { border-bottom-color: var(--wp--preset--color--primary); }
+.site-header { border-bottom: 1px solid var(--wp--preset--color--border); }
+
+/* Header CTA hides below the tablet breakpoint, as in the prototype. */
+@media (max-width: 1100px) {
+	.hide-below-tablet { display: none !important; }
+}
+
+/* Buttons: background transition only. */
+.wp-element-button, .wp-block-button__link { transition: background-color 0.15s, border-color 0.15s; }
+.wp-block-button.is-style-outline > .wp-block-button__link:hover { background-color: var(--wp--custom--button--outline-hover); color: var(--wp--preset--color--heading); }
+
+/* Lead paragraphs keep a readable measure. */
+.is-style-lead { max-width: 720px; }
+
+/* Numbered steps: large counters beside each item. */
+ol.is-style-steps { list-style: none; counter-reset: steps; display: grid; gap: var(--wp--preset--spacing--30); }
+ol.is-style-steps > li { counter-increment: steps; position: relative; padding-left: 3.5rem; }
+ol.is-style-steps > li::before {
+	content: counter(steps);
+	position: absolute; left: 0; top: -0.15rem;
+	width: 2.4rem; height: 2.4rem; border-radius: 50%;
+	display: grid; place-items: center;
+	background: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--primary);
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: 1.25rem;
+}
+ol.is-style-steps > li > strong:first-child { display: block; color: var(--wp--preset--color--heading); }
+
+/* Footer bottom bar text. */
+.site-footer .footer-end { color: #c2d6c7; font-size: 0.8rem; }
+
+/* Grids: two columns collapse to one on small screens even when a fixed count is set. */
+@media (max-width: 820px) {
+	.wp-block-group.is-layout-grid.collapse-mobile { grid-template-columns: 1fr !important; }
+}
+
+/* Page sections sit flush: no block gap between full-width bands. */
+.wp-block-post-content > .alignfull { margin-block: 0; }
+
+/* Template parts and main sit flush against each other. */
+.wp-site-blocks > * { margin-block-start: 0; }

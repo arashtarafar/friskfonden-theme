@@ -1,0 +1,10 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Steg",
+	"slug": "steps",
+	"blockTypes": [ "core/list" ],
+	"styles": {
+		"spacing": { "padding": { "left": "0" } }
+	}
+}

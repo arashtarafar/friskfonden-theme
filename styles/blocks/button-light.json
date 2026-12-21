@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Ljus",
+	"slug": "light",
+	"blockTypes": [ "core/button" ],
+	"styles": {
+		"color": { "background": "var(--wp--custom--button--light-bg)", "text": "var:preset|color|heading" },
+		"border": { "color": "var(--wp--custom--button--light-bg)", "width": "1px", "style": "solid" }
+	}
+}

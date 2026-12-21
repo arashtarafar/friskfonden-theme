@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Mörk sektion",
+	"slug": "section-dark",
+	"blockTypes": [ "core/group" ],
+	"styles": {
+		"color": { "background": "var:preset|color|deep", "text": "#e8f0e9" },
+		"elements": {
+			"heading": { "color": { "text": "#e8f0e9" } },
+			"link": { "color": { "text": "#e8f0e9" }, "typography": { "textDecoration": "none" }, ":hover": { "color": { "text": "var:preset|color|base" }, "typography": { "textDecoration": "underline" } } }
+		},
+		"blocks": {
+			"core/site-title": { "elements": { "link": { "color": { "text": "#e8f0e9" } } } },
+			"core/site-tagline": { "color": { "text": "#d8e7d9" } },
+			"core/navigation": { "elements": { "link": { "color": { "text": "#e8f0e9" } } } },
+			"core/separator": { "color": { "text": "#507465" } }
+		}
+	}
+}

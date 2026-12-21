@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Ämne",
+	"slug": "topic",
+	"blockTypes": [ "core/group" ],
+	"styles": {
+		"color": { "text": "#465b4e" },
+		"border": { "top": { "color": "var:preset|color|rule", "width": "1px", "style": "solid" } },
+		"spacing": { "padding": { "top": "var:preset|spacing|30" }, "blockGap": "0.6rem" },
+		"elements": {
+			"h3": { "typography": { "fontFamily": "var:preset|font-family|heading", "fontSize": "var:preset|font-size|x-large", "fontWeight": "500", "letterSpacing": "-0.01em" } }
+		}
+	}
+}

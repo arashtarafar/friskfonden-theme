@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Ingress",
+	"slug": "lead",
+	"blockTypes": [ "core/paragraph" ],
+	"styles": {
+		"color": { "text": "#43594b" },
+		"typography": { "fontSize": "var:preset|font-size|lead", "lineHeight": "1.62" }
+	}
+}
