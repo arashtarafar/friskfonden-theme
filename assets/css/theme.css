@@ -60,3 +60,6 @@ ol.is-style-steps > li > strong:first-child { display: block; color: var(--wp--p
 
 /* Template parts and main sit flush against each other. */
 .wp-site-blocks > * { margin-block-start: 0; }
+
+/* Footer: the green logo sits on a light round tile so it reads on dark green. */
+.site-footer .wp-block-site-logo img { background: var(--wp--preset--color--surface); border-radius: 50%; padding: 6px; box-sizing: content-box; }
